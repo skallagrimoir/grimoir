@@ -1,0 +1,319 @@
+/* Tausta ja keskittyminen */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #004225; /* päätausta */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    color: #333333;
+}
+
+/* Keskitetty sisältölaatikko */
+.main-container {
+    background-color: rgba(255, 255, 255, 0.95); /* läpinäkyvä valkoinen */
+    padding: 40px 0;
+    margin: 1rem 0;
+    border-radius: 12px;
+    max-width: 1100px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* ------------------------ footer ------------------------ */
+.site-footer {
+    color: #333333;
+    text-align: center;
+    padding: 15px 10px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    margin-top: 2rem;
+    border-top: 3px solid #333;
+}
+
+.site-footer .footer-copy {
+    font-weight: bold;
+}
+
+.site-footer .footer-text {
+    margin-top: 5px;
+    font-style: italic;
+}
+
+
+a:hover, .highlight:hover {
+    text-decoration: underline;
+}
+
+/* tekstit ja otsikot */
+
+h1 {
+    font-family: "Meie Script", cursive;
+    font-size: 3rem;
+    font-weight: 400;
+    color: #E7B10A;
+    text-align: center;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+h2 {
+    font-family: 'Merriweather', serif;
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    text-align: center;
+    color: #E7B10A;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+p {
+    margin: 20px 120px;
+    word-spacing: 3px;
+    line-height: 24px;
+    text-align: justify;
+}
+
+em {
+    font-family: 'Roboto', sans-serif;
+    font-size: 11px;
+    font-style: normal;
+    color: rgba(0,0,0,0.3);
+}
+
+strong {
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-family: "Arapey", serif;
+    font-weight: normal;
+    color: rgba(0,0,0,.3);
+    line-height: 20px;
+}
+
+/* tiedot */
+.taulukko {
+    width: 100%;
+    background-color: rgba(113, 90, 90, 0.15);
+    border-spacing: 0;
+}
+
+.tiedot {
+
+}
+.tiedot td {
+    border-bottom: 1px solid rgba(113, 90, 90, 0.15);
+    vertical-align: middle;
+}
+
+.tiedot img {
+    display: block;
+    object-fit: cover;
+    height: 338px;
+    width: 506px;
+}
+
+.kuva {
+    width: 50%;
+    padding: 0;
+    border: none !important;
+}
+
+.image-credit {
+    font-size: 0.85rem;
+    color: #555;
+    margin-top: 6px;
+    text-align: center;
+}
+
+.t {
+    color: #004225;
+    text-transform: uppercase;
+    padding: 13px 20px;
+    width: 150px;
+}
+
+.v {
+    padding: 13px 20px;
+}
+
+
+
+.tekstit{
+    margin-top: 2rem;
+    font-size: 1rem;
+}
+.historia {
+    font-size: 16px;
+    font-style: italic;
+    position: relative;
+    margin: 80px 0;
+}
+.historia:after {
+    content: '';
+    position: absolute;
+    left: 420px;
+    width: 250px;
+    bottom: -40px;
+    height: 3px;
+    background: rgb(113 90 90 / 0.13);
+}
+
+.table-section table {
+    border-collapse: collapse;
+    width: 95%;
+    margin: 0 auto 2rem auto;
+    font-size: 12px;
+}
+
+.table-section th,
+.table-section td {
+    border: 1px solid #ccc;
+    padding: 4px 6px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.table-section th {
+    background-color: #639C6E;
+    color: #fff;
+    font-weight: bold;
+}
+
+.table-section tr:nth-child(even) td {
+    background-color: #f0f0f0; /* vaalea vuorottelu riville */
+}
+
+.suku {
+    border-collapse: collapse;
+    width: 90%;
+    margin: 2rem auto;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    text-align: center;
+}
+
+.suku td {
+    border: 1px solid #ccc;
+    padding: 6px 10px;
+    vertical-align: middle;
+}
+
+.suku .v {
+    background-color: #639C6E;
+    color: #fff;
+}
+
+.suku .bl {
+    background-color: #E0E0E0;
+}
+
+.suku a {
+    color: inherit;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.suku a:hover {
+    text-decoration: underline;
+}
+/* ------------------------ Päiväkirja ------------------------ */
+.paivakirja {
+    list-style: none;
+    padding: 1rem;
+    margin: 1rem;
+}
+
+.paivakirja .entry {
+    border: 1px solid #ccc;
+    background-color: #f9f9f9;
+    margin-bottom: 1rem;
+    padding: 10px 15px;
+    border-radius: 6px;
+}
+
+.paivakirja .header {
+    display: flex;
+    justify-content: center; /* keskittää vaakasuunnassa */
+    gap: 10px; /* pieni väli päivämäärän ja otsikon välillä */
+    flex-wrap: wrap; /* jos tila loppuu, rivittää */
+    margin-bottom: 5px;
+}
+
+.paivakirja .pvm {
+    font-weight: bold;
+    color: #639C6E;
+}
+
+.paivakirja .otsikko {
+    font-family: 'Merriweather', serif;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+/* ------------------------ Kuvagalleria ------------------------ */
+.gallery-img {
+    max-width: 200px;
+    margin: 0.5rem;
+    border-radius: 6px;
+}
+
+/* ------------------------ Linkit / korostukset ------------------------ */
+a, .highlight {
+    color: #A0D468;
+    text-decoration: none;
+}
+
+
+/* index.php */
+
+
+.hevoset-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center; /* keskittää kortit */
+    margin-top: 1rem;
+}
+
+.hevonen {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 1rem;
+    text-align: center;
+    border-radius: 8px;
+    width: 200px;         /* kiinteä leveys kortille */
+    flex: 0 0 auto;       /* estää venymisen */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+}
+
+.hevonen:hover {
+    transform: scale(1.03);
+}
+
+.hevonen img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-bottom: 0.5rem;
+}
+.kasvatti-lista table {
+    border-collapse: collapse;
+    width: 100%;
+}
+.kasvatti-lista th, .kasvatti-lista td {
+    border: 1px solid #ccc;
+    padding: 6px;
+    text-align: center;
+}
+
+.site-footer {
+    text-align: center;
+    margin-top: 2rem;
+    padding: 1rem;
+    border-top: 2px solid #639C6E;
+    color: #555;
+}
+

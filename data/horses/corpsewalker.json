@@ -1,0 +1,139 @@
+{
+  "id": 3,
+  "slug": "corpsewalker",
+  "nimi": "Corpsewalker",
+  "rotu": "Oldenburg",
+  "sukupuoli": "ori",
+  "vari": "tummaruunikko",
+  "korkeus": 170,
+  "syntymapaiva": "04.12.2021",
+  "koulutus": "160cm",
+
+  "rekisterinumero": {
+    "nro": "VH00-000-0000",
+    "url": "https://virtuaalihevoset.net/virtuaalihevoset/hevonen/"
+  },
+
+  "kasvattaja": {
+    "nimi": "Virtuaalitalli",
+    "url": ""
+  },
+  "omistaja": {
+    "nimi": "Skalla, VRL-15253",
+    "url": "https://virtuaalihevoset.net/tunnus//15253"
+  },
+
+
+  "tekstit": {
+    "historia": "-Oletko nyt ihan varma?\n Theodoric kysyi mulkoillen karsinassa olevaa oria - tallimestarini ei todellakaan halunnut tämän nimistä hevosta talliin. Itse hevosessaan ei ollut vikaa, eikä minun mielestäni nimi pahentanut hevosta. Bongasin Corpsewalkerin myyntipalstalta ja kiinnitin huomioni sen miellyttävään laukkaan videolla. Halusin ehdottomasti lähteä katsomaan tätä oria myyntitallille, vaikka omat tiluksetkin olivat vielä täysin kesken. Ori oli jo valmiiksi peruskoulutettu ja se oli muutamia kertoja starttaillut pienissä luokissa.\n - Kyllä, se on täydellinen meille." ,
+    "luonne": "Corpsewalker, tutummin se meillä kääntyi vain Corpseksi, on ystävällinen ja hyvin osallistuva omilla aivoilla ajatteleva hevonen. Ori on koulutettu, sekä pidetty hyvin. Se on rohkea ja yritteliäs - välillä vähän liiaksikin. Ei hyväntahtoiselle orille voi olla vihainen pitkään. Corpsen kanssa pääsee pitkälle, jos on varustautunut rennolla asenteella ja huumorilla.\n\nKäsiteltäessä ori on korrekti. Se seurailee ihmisen touhuja ja saattaa tunkea turpaansa mukaan harjaussessioon. Tähän mennessä sen hoitamisessa, varustamisessa tai kuljetuksessa ei ole ilmennyt ongelmia. Enemmän sitä voisi verrata kiltihköön koiranpentuun, joka haluaa miellyttää ihmistään.\n\n Kentällä Corpse on hitaasti lämpeävä, hivenen jäykkä kehoinen ja vaatii ratsastajaltaan määrätietoisuutta. Corpsella on uskomaton taito lukea rataa ja huolehtia oma tonttinsa ratsastajasta välittämättä - parhaimmillaan ihmisen tehtäväksi jää istua kyydissä ja antaa orin suorittaa esteillä. Sileällä orin kanssa saa tehdä enemmän töitä, vaikka se vastaakin apuihin ihan hyvin. Olen monesti nauranut, että Corpse on addrenaliininarkkari - esteet tarjoavat sille tarpeeksi jännitystä, mutta sileällä orista tulee laiska.\n\n Jos Corpsesta pitää yksi huono puoli valita kerrottavaksi, niin se ei oikein tule toimeen muiden hevosten kanssa. Ihmiselle ori on enkeli, mutta muiden hevosten kanssa se ei vain puhu samaa kieltä.",
+    "sukuselvitys": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean luctus auctor dictum. Fusce eleifend consectetur rhoncus. Nulla in neque eu massa rutrum vulputate in nec urna. Aliquam porttitor tempor sapien sed aliquam. Donec elit lectus, posuere nec iaculis vel, finibus vitae odio. Suspendisse eget dui quis est feugiat maximus. Nunc varius dignissim fringilla. Maecenas at finibus elit, sed lacinia enim. Vivamus sit amet sagittis velit. Pellentesque placerat gravida tellus condimentum fringilla. Nunc posuere eros dolor, quis eleifend urna varius sed. Ut lacinia consequat purus non bibendum. Cras mollis sapien quis euismod finibus. Mauris ultrices ultrices lacus ac egestas. Maecenas vestibulum sed neque vel ultrices.\n\nPhasellus eu egestas arcu, et malesuada felis. Duis at nulla vel tellus laoreet tempor at ullamcorper lacus. Curabitur luctus, nisi eget tristique pretium, sapien dui maximus ante, eu volutpat metus elit ac nisi. Mauris eu lectus eget sem viverra vestibulum sit amet sit amet quam. Ut lacus sem, laoreet eget varius sed, commodo in ante. Quisque vulputate fermentum sapien, vitae vehicula tellus laoreet ut. Donec consectetur metus gravida cursus venenatis. Quisque non turpis a libero molestie dapibus sed in risus. Mauris non augue vel odio cursus auctor.\n\nAliquam congue blandit convallis. Vivamus tempus auctor venenatis. Vivamus a ante eu lorem mattis tincidunt. In ac risus dui. Nam auctor odio sed ex aliquam sagittis. Cras pharetra nisi vitae orci condimentum, accumsan vehicula felis auctor. Nulla rhoncus, arcu vel bibendum tincidunt, leo massa vestibulum elit, a interdum purus arcu vel dolor. Nam pellentesque tristique quam vitae semper. Donec vulputate elit eu tincidunt malesuada. Suspendisse sed vestibulum massa. In sit amet porta elit. Aliquam erat ipsum, maximus ac est vel, pellentesque ornare magna. Nunc sit amet vestibulum lorem, non maximus magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Fusce blandit odio in velit tempor porta.\n\nDuis diam nunc, interdum eget massa sit amet, fermentum efficitur augue. Nullam non elementum dolor. In at porta lacus, finibus hendrerit elit. Donec finibus tempor mauris sed lobortis. Mauris aliquet enim turpis, ut tempus erat condimentum vitae. Sed ut ante a sapien porta fermentum non quis sapien. Aliquam ac quam venenatis metus gravida vulputate sed ut diam. Aenean sit amet venenatis arcu. Nulla facilisi. Donec vitae nisl mi.\n\nNullam tincidunt sagittis sapien, ut euismod diam. Nam velit mi, volutpat sit amet orci eget, faucibus pharetra est. Praesent accumsan elit sit amet risus porttitor bibendum. Maecenas et est quis purus malesuada sollicitudin ut id libero. Cras odio turpis, accumsan sit amet euismod quis, consequat vel neque. Integer mattis justo eu ligula aliquam, sit amet efficitur augue rutrum. Praesent feugiat tristique commodo.",
+    "paivakirja": [
+      {
+        "pvm": "",
+        "otsikko": "",
+        "tapahtuma": "",
+        "merkinta": ""
+      }
+    ]
+  },
+
+
+ "sukutaulu": {
+    "isa": {
+      "nimi": "Dirtkeeper",
+      "url": "",
+      "tiedot": "EVM",
+      "isa": {
+        "nimi": "Spiderdigger",
+        "url": "",
+        "tiedot": "EVM",
+        "isa": {
+          "nimi": "nimi",
+          "url": "",
+          "tiedot": "EVM"
+        },
+        "ema": {
+          "nimi": "nimi",
+          "url": "",
+          "tiedot": "EVM"
+        }
+      },
+      "ema": {
+        "nimi": "nimi",
+        "url": "",
+        "tiedot": "EVM",
+        "isa": {
+          "nimi": "nimi",
+          "url": "",
+          "tiedot": "EVM"
+        },
+        "ema": {
+          "nimi": "nimi",
+          "url": "",
+          "tiedot": "EVM"
+        }
+      }
+    },
+    "ema": {
+      "nimi": "emän nimi",
+      "url": "",
+      "tiedot": "EVM",
+      "isa": {
+        "nimi": "nimi",
+        "url": "",
+        "tiedot": "EVM"
+      },
+      "ema": {
+        "nimi": "nimi",
+        "url": "",
+        "tiedot": "EVM"
+      }
+    }
+  },
+
+  "jalkelaiset": [
+    {
+      "rotu": "oldenburg",
+      "skp": "tamma",
+      "nimi": {
+        "nimi": "",
+        "url": ""
+      },
+      "syntymapaiva": "00.00.0000",
+      "vanhempi": {
+        "nimi": "Ori",
+        "url": ""
+      },
+      "meriitit": ""
+    }
+  ],
+
+  "kilpailut": [
+    {
+      "tyyppi": "koulu",
+      "paivamaara": "00.00.0000",
+      "paikka": "talli",
+      "luokka": "He A",
+      "sija": "2/15",
+      "prosentit": "68.7"
+    },
+    {
+      "tyyppi": "este",
+      "paivamaara": "00.00.0000",
+      "paikka": "talli",
+      "luokka": "110cm",
+      "sija": "5/25",
+      "prosentit": ""
+    }
+  ],
+
+  "kuvat": [
+    {
+      "url": "images/corpsewalker.JPG",
+      "kuvaaja": "AKVapaasti",
+      "linkki": "https://vapaastiak.blogspot.com/p/etusivu.html"
+    }
+
+  ]
+}
